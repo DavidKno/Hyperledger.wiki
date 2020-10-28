@@ -46,7 +46,12 @@ Verificamos que esta arrancado el servicio
 
 `sudo systemctl status docker`
 
-nos mostrará una salida como esta:
+Nos mostrará una salida como esta:
 
 ![](https://drive.google.com/file/d/10pKtOR0zoeX62oGdgeyoto90ePMFZ4yB/view?usp=sharing)
 
+### Descargar Hyperledger Fabric
+
+
+
+`sudo curl -sSL https://goo.gl/6wtTN5 | sudo bash`
