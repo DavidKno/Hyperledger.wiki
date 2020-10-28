@@ -1,6 +1,6 @@
 
 ## Instalación de requisitos
-Este manual está creado mediante una máquina con ubuntu 16.04.
+Este manual está creado mediante una máquina con Ubuntu 16.04.
 
 Primero debemos instalar go y establecer su ruta en el path para que sea accesible, para esto, primero instalamos con:
 
@@ -12,7 +12,7 @@ Incluimos en el path, y creamos una variable que apunte a su directorio:
 
 `export PATH=$PATH:$GOPATH/bin`
 
-Los smart contrats de Hyperledger pueden estar escritos en nodejs y python, instalaremos estas dependencias:
+Los smart contrats de Hyperledger pueden estar escritos en nodejs y python, instalamos estas dependencias:
 
 `sudo apt-get install curl`
 
@@ -30,17 +30,23 @@ Necesitamos instalar docker, para desplegar Hyperledger.
 
 Primero añadiremos la clave GPG del repositorio de docker:
 
-
-
 `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
 
-`sudo add-apt-repository “deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable”`
+`sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable"`
 
-Actualizamos la base de datos de paquetes e instalamos Docker:
+Actualizamos los paquetes e instalamos Docker:
 
 `sudo apt-get update`
 
-`sudo apt-get install -y docker-ce`
+`sudo apt-get install docker-ce`
+
 `sudo apt-get install docker-compose`
-`sudo apt-get upgrade`
+
+Verificamos que esta arrancado el servicio
+
+`sudo systemctl status docker`
+
+nos mostrará una salida como esta:
+
+![](https://drive.google.com/file/d/10pKtOR0zoeX62oGdgeyoto90ePMFZ4yB/view?usp=sharing)
 
