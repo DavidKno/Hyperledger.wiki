@@ -48,10 +48,29 @@ Verificamos que esta arrancado el servicio
 
 Nos mostrará una salida como esta:
 
-![](https://drive.google.com/file/d/10pKtOR0zoeX62oGdgeyoto90ePMFZ4yB/view?usp=sharing)
+![UP](https://drive.google.com/file/d/10pKtOR0zoeX62oGdgeyoto90ePMFZ4yB/view?usp=sharing)
+
 
 ### Descargar Hyperledger Fabric
 
-
+Ejecutamos el comando:
 
 `sudo curl -sSL https://goo.gl/6wtTN5 | sudo bash`
+
+## Levantar red
+
+Para verificar que todo se ha instalado correctamente vamos ha ejecutar una red de pruebas que trar Fabric por defecto. 
+
+Para empezar accedemos a la carpeta donde se encuentra la red por defecto y la generamos.
+
+`cd fabric-samples/first-network`
+
+`./byfn.sh generate`
+
+Arrancamos la red
+
+`./byfn.sh up`
+
+Confirmamos que queremos inicar la red
+
+
