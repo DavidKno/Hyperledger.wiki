@@ -57,9 +57,9 @@ Ejecutamos el comando:
 
 `sudo curl -sSL https://goo.gl/6wtTN5 | sudo bash`
 
-## Levantar red
+## Levantar red de pruebas
 
-Para verificar que todo se ha instalado correctamente vamos ha ejecutar una red de pruebas que trar Fabric por defecto. 
+Para verificar que todo se ha instalado correctamente vamos ha ejecutar una red de pruebas que trae Fabric por defecto. 
 
 Para empezar accedemos a la carpeta donde se encuentra la red por defecto y la generamos.
 
@@ -71,6 +71,7 @@ Arrancamos la red
 
 `./byfn.sh up`
 
-Confirmamos que queremos inicar la red
+Confirmamos que queremos inicar la red ejecutando el siguiente comando para enumerar todos los contenedores de Docker en ejecucion.
 
+`docker ps -a`
 
